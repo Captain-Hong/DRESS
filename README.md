@@ -1,4 +1,4 @@
-# DRESS (Fundus Segmentation)
+# DRESS 
 
 This repository contains the fundus image segmentation implementation of **DRESS: Domain repartitioning with structure and style augmentation for domain generalization in medical image segmentation**. DRESS initializes data-driven pseudo-domains from frozen VGG16 features, progressively updates the partitions using learned style representations, and combines mask-guided structural augmentation with dual contrastive learning.
 
