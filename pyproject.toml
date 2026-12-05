@@ -1,0 +1,25 @@
+[project]
+name = "dress-fundus"
+version = "0.1.0"
+description = "Fundus segmentation implementation of DRESS"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.0",
+  "torchvision>=0.15",
+  "numpy>=1.23",
+  "scipy>=1.10",
+  "scikit-learn>=1.2",
+  "scikit-image>=0.20",
+  "opencv-python-headless>=4.8",
+  "Pillow>=9.5",
+  "matplotlib>=3.7",
+  "PyYAML>=6.0",
+  "tqdm>=4.65",
+  "tensorboardX>=2.6",
+  "pytorch-metric-learning>=2.3",
+  "MedPy>=0.4",
+  "pytz>=2023.3",
+]
+
+[tool.uv]
+package = false
