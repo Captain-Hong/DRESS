@@ -1,0 +1,20 @@
+task: prostate
+seed: 123
+data_size: 384
+in_channel: 1
+num_classes: 1
+centers: [BIDMC, BMC, HK, I2CVB, RUNMC, UCL]
+batch_size: 8
+epochs: 200
+learning_rate: 0.001
+z_length: 16
+anatomy_channel: 8
+min_clusters: 3
+max_clusters: 5
+recluster_interval: 100
+warmup_epochs: 30
+ball_curve: 0.5
+inner_ratio: 0.4
+struct_seg_w: 0.25
+struct_contrast_w: 0.1
+tau: 0.1
